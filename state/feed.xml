@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:41:48 +0000</lastBuildDate>
-    <item>
-      <title>CalAccess: Garry Tan donated $10000 to unknown recipient</title>
-      <link>https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=</link>
-      <description>TAN, GARRY gave $10000 to unknown recipient on 5/20/2026 12:00:00 AM (filing 3180915).</description>
-      <guid isPermaLink="false">ca-rcpt-3180915-4</guid>
-      <pubDate>Sat, 01 Aug 2026 09:11:59 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 29 Dec 2026 15:42:06 +0000</lastBuildDate>
     <item>
       <title>CalAccess: Reed Hastings donated $1400 to unknown recipient</title>
       <link>https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=</link>
@@ -2107,6 +2100,13 @@
       <description>Singerman, Brian gave $5900 to unknown recipient on 10/2/2026 12:00:00 AM (filing 3215118).</description>
       <guid isPermaLink="false">ca-rcpt-3215118-70</guid>
       <pubDate>Wed, 09 Dec 2026 22:07:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>CalAccess: Reed Hastings donated $1500 to unknown recipient</title>
+      <link>https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=</link>
+      <description>Hastings, Reed gave $1500 to unknown recipient on 8/17/2026 12:00:00 AM (filing 3199499).</description>
+      <guid isPermaLink="false">ca-rcpt-3199499-52</guid>
+      <pubDate>Tue, 29 Dec 2026 15:41:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
